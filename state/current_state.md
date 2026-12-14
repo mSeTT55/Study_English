@@ -22,3 +22,6 @@ Technical mock interview. Independent tools and motivation openings. Age and ful
 ## Interview follow-up CP-20261214-04
 Guided age and develop recovered. Reused a modeled thinking pause. Independently conveyed a before/after improvement. Review before it took, now it takes and depending on. Let learner retry the time comparison, then connect the example to the interview.
 Learner requested full mock interview now. Guided impact sentence used depending of. Review depending on. Listen to opening, then duties, automation example, impact and motivation.
+
+## Interview CP-20261214-06
+Age recalled independently. Guided reuse of different Linux distributions. Self-repaired administer. Long linked clauses obscured daily duties. Learner asked how much technical detail to include. Retry in two sentences with one middleware example. Save details for follow-up.
