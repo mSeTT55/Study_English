@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
-  "generation": 5,
+  "generation": 6,
   "status": "verified",
-  "verified_at": "2026-12-14T23:06:51.524Z",
-  "last_data_commit_sha": "5f3865c5b1860c67c5cc5a7e17ad70def8b78aab",
+  "verified_at": "2026-12-14T23:15:58.319Z",
+  "last_data_commit_sha": "4c842ff141d06ec63326159361e2915dd4c2f818",
   "session_id": "SESS-20261214-02",
-  "checkpoint_id": "CP-20261214-06",
+  "checkpoint_id": "CP-20261214-07",
   "session_status": "active",
   "streams": {
     "data/learning/learning_events.jsonl": {
-      "count": 30,
-      "last_id": "E0030",
-      "last_at": "2026-12-14T20:04:31-03:00",
-      "blob_sha": "917a759735b49fdd4717dfaa5db7d5a738bfba68"
+      "count": 36,
+      "last_id": "E0036",
+      "last_at": "2026-12-14T20:12:49-03:00",
+      "blob_sha": "5e031876cf4c646df9f9474db03390b87df8110c"
     },
     "data/learning/exposure_events.jsonl": {
-      "count": 25,
-      "last_id": "X0025",
-      "last_at": "2026-12-14T20:03:12-03:00",
-      "blob_sha": "e9d35f02987977e6501d00791746a9477aca2bad"
+      "count": 29,
+      "last_id": "X0029",
+      "last_at": "2026-12-14T20:12:41-03:00",
+      "blob_sha": "8274936b372ad557841617c33f889659a44b051d"
     },
     "data/learning/context_checkpoints.jsonl": {
-      "count": 6,
-      "last_id": "CP-20261214-06",
-      "last_at": "2026-12-14T23:06:35.826Z",
-      "blob_sha": "517a467445b7da848f03ff31f22807732d561d14"
+      "count": 7,
+      "last_id": "CP-20261214-07",
+      "last_at": "2026-12-14T23:15:44.229Z",
+      "blob_sha": "91690f98ea44f0fabe18adc398056c7deb2c8418"
     }
   },
   "state_files": {
     "state/active_session.md": {
-      "blob_sha": "bd7592549dbc0f215e618fda9d4f6aa7083defe2"
+      "blob_sha": "098955bd30d0e568b90e63e930ab8dcfee293a16"
     },
     "state/current_state.md": {
-      "blob_sha": "41798f74e126721bf30c98f503f57a0cecc9ec3d"
+      "blob_sha": "f649148091b5b053659bd733f73d17c058efb5b1"
     },
     "data/learning/mastery.csv": {
-      "blob_sha": "a142dd1c7376b76c829754f21462b960b68e32ba"
+      "blob_sha": "89d0c916aa3c691b8139558322cf36dcbab00a9d"
     },
     "data/learning/sessions.csv": {
       "blob_sha": "bd9a4afafccc3a8452510ddde3cc02d3863d858f"
     }
   },
-  "notes": "Daily duties retry."
+  "notes": "Full rounds pending. Career progression prompt."
 }
