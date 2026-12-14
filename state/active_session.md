@@ -1,12 +1,12 @@
 # Active conversation checkpoint
 Status: **active**
-Last checkpoint: 2026-12-14T22:53:34.341Z
+Last checkpoint: 2026-12-14T23:00:40.100Z
 Session ID: SESS-20261214-02
-Checkpoint ID: CP-20261214-03
+Checkpoint ID: CP-20261214-05
 Mode: voice
 Topic: T005
-Technical mock interview. Independent tools and motivation openings. Age and full tools answer after modeling. Learner wants another full round now.
-Last tutor question: Can you tell me a bit about yourself?
+Learner requested full mock interview now. Guided impact sentence used depending of. Review depending on. Independent impact description, guided past reduced.
+Last tutor question: Could you tell me a little about yourself?
 Pending answer: yes
-Review: G001 age and G025 parallel verbs.
-Next: Wait for the full introduction. Give one correction and revisit responsibilities, tools and a specific motivation.
+Review: G033
+Next: Listen to opening, then duties, automation example, impact and motivation.
