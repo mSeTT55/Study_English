@@ -15,3 +15,6 @@ Last diagnostic: SESS-20261214-01 (closed).
 
 ## Next session
 Review weak/due items first with fresh contexts, use past irregulars and negatives, then future and open-ended narration. Ask a slightly longer listening question and check details such as contrast. Distinguish assisted from independent production; only introduce new verbs if recall permits. Historical catalog exposure remains separate from observed usage.
+
+## Active interview practice CP-20261214-03
+Technical mock interview. Independent tools and motivation openings. Age and full tools answer after modeling. Learner wants another full round now. Wait for the full introduction. Give one correction and revisit responsibilities, tools and a specific motivation.
