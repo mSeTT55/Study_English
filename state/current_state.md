@@ -18,3 +18,7 @@ Review weak/due items first with fresh contexts, use past irregulars and negativ
 
 ## Active interview practice CP-20261214-03
 Technical mock interview. Independent tools and motivation openings. Age and full tools answer after modeling. Learner wants another full round now. Wait for the full introduction. Give one correction and revisit responsibilities, tools and a specific motivation.
+
+## Interview follow-up CP-20261214-04
+Guided age and develop recovered. Reused a modeled thinking pause. Independently conveyed a before/after improvement. Review before it took, now it takes and depending on. Let learner retry the time comparison, then connect the example to the interview.
+Learner requested full mock interview now. Guided impact sentence used depending of. Review depending on. Listen to opening, then duties, automation example, impact and motivation.
