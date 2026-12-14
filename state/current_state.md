@@ -25,3 +25,6 @@ Learner requested full mock interview now. Guided impact sentence used depending
 
 ## Interview CP-20261214-06
 Age recalled independently. Guided reuse of different Linux distributions. Self-repaired administer. Long linked clauses obscured daily duties. Learner asked how much technical detail to include. Retry in two sentences with one middleware example. Save details for follow-up.
+
+## Interview CP-20261214-07
+Guided duties, impact, motivation and language comfort practice. Independently said I have been studying every day. Asked about proud of. Repeated from ... to and depending on separately. Requested two complete mock interviews today. Round one: career progression, role, project, troubleshooting, motivation, availability, candidate questions. Practice clarification and listening. Round two with fresh wording.
