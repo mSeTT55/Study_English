@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generation": 1,
+  "generation": 2,
   "status": "verified",
-  "verified_at": "2026-12-14T14:32:43.803Z",
-  "last_data_commit_sha": "4e743f8939939cfb30cd988abde63bc929deb84d",
-  "session_id": "SESS-20261214-01",
-  "checkpoint_id": "CP-20261214-01",
-  "session_status": "idle",
+  "verified_at": "2026-12-14T22:40:44.702Z",
+  "last_data_commit_sha": "69bc8310bb77bb7cba3abd58d227c4add749406b",
+  "session_id": "SESS-20261214-02",
+  "checkpoint_id": "CP-20261214-02",
+  "session_status": "active",
   "streams": {
     "data/learning/learning_events.jsonl": {
       "count": 9,
@@ -15,21 +15,21 @@
       "blob_sha": "af79002623407529fb5b0b5b93aa2c55109d72f3"
     },
     "data/learning/exposure_events.jsonl": {
-      "count": 9,
-      "last_id": "X0009",
-      "last_at": "2026-12-14T11:29:50-03:00",
-      "blob_sha": "e2dc20729b04cbaefb1d37f1dec6dcb25c5d5cdd"
+      "count": 11,
+      "last_id": "X0011",
+      "last_at": "2026-12-14T22:40:40.097Z",
+      "blob_sha": "73fff12b19a64fa296929c61136ecc4154648c06"
     },
     "data/learning/context_checkpoints.jsonl": {
-      "count": 1,
-      "last_id": "CP-20261214-01",
-      "last_at": "2026-12-14T11:30:32-03:00",
-      "blob_sha": "a6cd1fe1940b73cce8eecdb705050ed2d899fad7"
+      "count": 2,
+      "last_id": "CP-20261214-02",
+      "last_at": "2026-12-14T22:40:40.097Z",
+      "blob_sha": "04b82475081fbaa8af3202bc556b55aeff203fa8"
     }
   },
   "state_files": {
     "state/active_session.md": {
-      "blob_sha": "b035a5e9b4b2f0ed72b41e6f505c65fd8417c095"
+      "blob_sha": "03fe6da2cb3e76fb23e0b98dd9f3889b87a091ff"
     },
     "state/current_state.md": {
       "blob_sha": "758231a767bb3074311e77784322ec72be26d01c"
@@ -41,5 +41,5 @@
       "blob_sha": "bd9a4afafccc3a8452510ddde3cc02d3863d858f"
     }
   },
-  "notes": "Initial oral diagnostic recorded from the supplied timestamped transcript; call-minute anchor approximate. All data content and blob SHAs read back before manifest publication. No missing utterances inferred."
+  "notes": "Interview opening pending. No new scored attempts."
 }
