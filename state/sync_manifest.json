@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generation": 6,
+  "generation": 7,
   "status": "verified",
-  "verified_at": "2026-12-14T23:15:58.319Z",
-  "last_data_commit_sha": "4c842ff141d06ec63326159361e2915dd4c2f818",
+  "verified_at": "2026-12-14T23:24:04.140Z",
+  "last_data_commit_sha": "e4e87c0a28c1bb1c79039ae3202aec60ac854753",
   "session_id": "SESS-20261214-02",
-  "checkpoint_id": "CP-20261214-07",
+  "checkpoint_id": "CP-20261214-08",
   "session_status": "active",
   "streams": {
     "data/learning/learning_events.jsonl": {
@@ -15,21 +15,21 @@
       "blob_sha": "5e031876cf4c646df9f9474db03390b87df8110c"
     },
     "data/learning/exposure_events.jsonl": {
-      "count": 29,
-      "last_id": "X0029",
-      "last_at": "2026-12-14T20:12:41-03:00",
-      "blob_sha": "8274936b372ad557841617c33f889659a44b051d"
+      "count": 32,
+      "last_id": "X0032",
+      "last_at": "2026-12-14T23:23:58.482Z",
+      "blob_sha": "748565f46599d39354ad848ce49be9c4596b187f"
     },
     "data/learning/context_checkpoints.jsonl": {
-      "count": 7,
-      "last_id": "CP-20261214-07",
-      "last_at": "2026-12-14T23:15:44.229Z",
-      "blob_sha": "91690f98ea44f0fabe18adc398056c7deb2c8418"
+      "count": 8,
+      "last_id": "CP-20261214-08",
+      "last_at": "2026-12-14T23:23:58.482Z",
+      "blob_sha": "c21f1212eb66902e9223656cbdeb20283ad74881"
     }
   },
   "state_files": {
     "state/active_session.md": {
-      "blob_sha": "098955bd30d0e568b90e63e930ab8dcfee293a16"
+      "blob_sha": "d9584486ae06d5a0183c1ddd65e730452007aac4"
     },
     "state/current_state.md": {
       "blob_sha": "f649148091b5b053659bd733f73d17c058efb5b1"
@@ -41,5 +41,5 @@
       "blob_sha": "bd9a4afafccc3a8452510ddde3cc02d3863d858f"
     }
   },
-  "notes": "Full rounds pending. Career progression prompt."
+  "notes": "Practice guide introduced. Two mock interviews pending. No new scored attempts."
 }
