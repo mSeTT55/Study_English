@@ -1,12 +1,12 @@
 # Active conversation checkpoint
 Status: **active**
-Last checkpoint: 2026-12-14T23:00:40.100Z
+Last checkpoint: 2026-12-14T23:06:35.826Z
 Session ID: SESS-20261214-02
-Checkpoint ID: CP-20261214-05
+Checkpoint ID: CP-20261214-06
 Mode: voice
 Topic: T005
-Learner requested full mock interview now. Guided impact sentence used depending of. Review depending on. Independent impact description, guided past reduced.
-Last tutor question: Could you tell me a little about yourself?
+Age recalled independently. Guided reuse of different Linux distributions. Self-repaired administer. Long linked clauses obscured daily duties. Learner asked how much technical detail to include.
+Last tutor question: What do you do on a typical day?
 Pending answer: yes
-Review: G033
-Next: Listen to opening, then duties, automation example, impact and motivation.
+Review: G025
+Next: Retry in two sentences with one middleware example. Save details for follow-up.
