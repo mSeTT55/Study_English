@@ -1,12 +1,12 @@
 # Active conversation checkpoint
 Status: **active**
-Last checkpoint: 2026-12-14T23:06:35.826Z
+Last checkpoint: 2026-12-14T23:15:44.229Z
 Session ID: SESS-20261214-02
-Checkpoint ID: CP-20261214-06
+Checkpoint ID: CP-20261214-07
 Mode: voice
 Topic: T005
-Age recalled independently. Guided reuse of different Linux distributions. Self-repaired administer. Long linked clauses obscured daily duties. Learner asked how much technical detail to include.
-Last tutor question: What do you do on a typical day?
+Guided duties, impact, motivation and language comfort practice. Independently said I have been studying every day. Asked about proud of. Repeated from ... to and depending on separately. Requested two complete mock interviews today.
+Last tutor question: How did you go from IT support to your current role in Linux and DevOps?
 Pending answer: yes
-Review: G025
-Next: Retry in two sentences with one middleware example. Save details for follow-up.
+Review: G025 and G033
+Next: Round one: career progression, role, project, troubleshooting, motivation, availability, candidate questions. Practice clarification and listening. Round two with fresh wording.
