@@ -1,7 +1,10 @@
 item_type,item_id,skill,tense,form,attempts,independent_correct,assisted_correct,last_seen_at,last_tested_at,next_review_at,level,common_error,updated_at
 chunk,C013,listening,present,affirmative,1,1,0,2026-12-14T11:30:07-03:00,2026-12-14T11:30:07-03:00,2026-12-16T11:30:07-03:00,2,,2026-12-14T14:32:25.706Z
-grammar,G025,guided_production,present,affirmative,3,1,2,2026-12-14T11:29:25-03:00,2026-12-14T11:29:25-03:00,2026-12-16T11:29:25-03:00,2,,2026-12-14T14:32:25.706Z
+grammar,G025,guided_production,present,affirmative,5,1,3,2026-12-14T19:50:43-03:00,2026-12-14T19:50:43-03:00,2026-12-15T08:00:00-03:00,2,Parallel verbs,2026-12-14T22:53:34.341Z
 grammar,G025,listening,present,affirmative,1,0,0,2026-12-14T11:28:56-03:00,2026-12-14T11:28:56-03:00,2026-12-16T11:28:56-03:00,2,Understood the main gist; omitted the contrast and still.,2026-12-14T14:32:25.706Z
 grammar,G027,listening,present,question,1,1,0,2026-12-14T11:28:16-03:00,2026-12-14T11:28:16-03:00,2026-12-16T11:28:16-03:00,2,,2026-12-14T14:32:25.706Z
 grammar,G033,guided_production,past,affirmative,1,0,1,2026-12-14T11:26:50-03:00,2026-12-14T11:26:50-03:00,2026-12-16T11:26:50-03:00,2,,2026-12-14T14:32:25.706Z
 verb,V014,guided_production,present,affirmative,1,0,0,2026-12-14T11:27:57-03:00,2026-12-14T11:27:57-03:00,2026-12-16T11:27:57-03:00,2,New collocation make exercises is unnatural for doing physical exercise; use exercise or do exercises.,2026-12-14T14:32:25.706Z
+grammar,G001,independent_production,present,affirmative,1,0,0,2026-12-14T19:44:14-03:00,2026-12-14T19:44:14-03:00,2026-12-15T08:00:00-03:00,1,Age with be,2026-12-14T22:53:34.341Z
+grammar,G001,guided_production,present,affirmative,1,0,1,2026-12-14T19:45:16-03:00,2026-12-14T19:45:16-03:00,2026-12-15T08:00:00-03:00,1,Age with be,2026-12-14T22:53:34.341Z
+grammar,G025,independent_production,present,affirmative,3,2,0,2026-12-14T19:51:06-03:00,2026-12-14T19:51:06-03:00,2026-12-15T08:00:00-03:00,1,Word order,2026-12-14T22:53:34.341Z
