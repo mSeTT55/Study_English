@@ -1,22 +1,19 @@
 # Active conversation checkpoint
 
 Status: **idle**
-Last checkpoint: none
-Session ID: none
-Mode: voice-first bilingual preference; no actual active session was recorded
+Last checkpoint: 2026-12-14T11:30:32-03:00 (approximate)
+Session ID: SESS-20261214-01
+Checkpoint ID: CP-20261214-01
+Mode: voice
 
 ## Conversation continuity
-- Current topic: none
-- Learner's immediate goal: not specified
-- Last meaningful learner-turn summary: none
-- Last tutor question awaiting reply: none
-- Pending answer: no
-- Correction or re-test not yet completed: none
-- Recently encountered items: none recorded in a study session
-- Independently produced items: none assessed yet
-- Next conversational move: consult `state/current_state.md` and perform a small active-recall diagnostic, unless the learner starts a topic spontaneously
+- Current topic: closed oral placement diagnostic (routine and listening).
+- Learner's immediate goal: provisional level estimate.
+- Last meaningful learner turn: asked how to estimate their level after completing the diagnostic.
+- Last tutor question awaiting reply: none.
+- Pending answer: no.
+- Correction or re-test: present/past retrieval, do exercises vs make exercises, contrast markers but/still/even.
+- Independently produced: basic routine, self-corrected tense; gist understood in both listening attempts. Past form confirmed after model, original transcription uncertain.
+- Next conversational move: reassess at A2 with new, unmodeled daily-life prompts; test negatives, future, past irregulars, and longer independent description.
 
-## Persistence notes
-This is an **idle baseline template**, not a claim that a Voice session was saved. When a real session begins, keep this checkpoint minimal and update it at natural topic transitions only if repository write tools are available.
-
-Public repository: avoid identifying details, confidential work facts, full conversation transcripts, and third-party audio.
+No prior unrecorded speech inferred. Do not treat the provisional level as a formal CEFR score.
