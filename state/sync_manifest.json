@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
-  "generation": 3,
+  "generation": 4,
   "status": "verified",
-  "verified_at": "2026-12-14T22:53:50.865Z",
-  "last_data_commit_sha": "d2a94aaa713129136543e1e4bf07f32de4fdea6a",
+  "verified_at": "2026-12-14T23:00:54.370Z",
+  "last_data_commit_sha": "679517bb92b3bfb12be6d9f46a59b51a6a1a5c5d",
   "session_id": "SESS-20261214-02",
-  "checkpoint_id": "CP-20261214-03",
+  "checkpoint_id": "CP-20261214-05",
   "session_status": "active",
   "streams": {
     "data/learning/learning_events.jsonl": {
-      "count": 16,
-      "last_id": "E0016",
-      "last_at": "2026-12-14T19:51:06-03:00",
-      "blob_sha": "84c7a29260a84768f096f0b172131cbe75db0bbb"
+      "count": 25,
+      "last_id": "E0025",
+      "last_at": "2026-12-14T19:59:04-03:00",
+      "blob_sha": "b3e3dc2a59c6af54bc0f7fa983325c94949e6a1d"
     },
     "data/learning/exposure_events.jsonl": {
-      "count": 14,
-      "last_id": "X0014",
-      "last_at": "2026-12-14T19:50:20-03:00",
-      "blob_sha": "bdee3935adbd5d078171276f7f984d6c8ce36b68"
+      "count": 22,
+      "last_id": "X0022",
+      "last_at": "2026-12-14T19:58:50-03:00",
+      "blob_sha": "96dc314310eefb361d23d655e4b0c038d3699041"
     },
     "data/learning/context_checkpoints.jsonl": {
-      "count": 3,
-      "last_id": "CP-20261214-03",
-      "last_at": "2026-12-14T22:53:34.341Z",
-      "blob_sha": "d758a20b03290e48dd48083874bf5998470fcdbb"
+      "count": 5,
+      "last_id": "CP-20261214-05",
+      "last_at": "2026-12-14T23:00:40.100Z",
+      "blob_sha": "8156a9e5680cb4c6d0bc43e80b79468af25a80e4"
     }
   },
   "state_files": {
     "state/active_session.md": {
-      "blob_sha": "7b9d98a35bb43de455e59eaa8378fcc9f2acab9a"
+      "blob_sha": "5afc18138aa4c8d0c9b25f609bd2046c9c3a48dc"
     },
     "state/current_state.md": {
-      "blob_sha": "f8c8229656fe5516879870a2761e328bd6800f3b"
+      "blob_sha": "723ce5d13d83f48b6f3ab46c62cde37df313ea83"
     },
     "data/learning/mastery.csv": {
-      "blob_sha": "cbb41eb1bededcb0442f0b56584305bc15189624"
+      "blob_sha": "475e652c63b967bc0038cfcaf30d4cb8be7b5840"
     },
     "data/learning/sessions.csv": {
       "blob_sha": "bd9a4afafccc3a8452510ddde3cc02d3863d858f"
     }
   },
-  "notes": "Voice interview round recorded. Restart requested."
+  "notes": "Full mock interview requested."
 }
