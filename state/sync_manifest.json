@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generation": 8,
+  "generation": 9,
   "status": "verified",
-  "verified_at": "2026-12-14T23:58:33.295Z",
-  "last_data_commit_sha": "26a16eccd9543b19f3a078c0b94d39be7d4d032d",
+  "verified_at": "2026-12-15T00:23:44.470Z",
+  "last_data_commit_sha": "fb890c5c5e5b8761512b2f43d1f4c5ec8d90c28c",
   "session_id": "SESS-20261214-02",
-  "checkpoint_id": "CP-20261214-09",
+  "checkpoint_id": "CP-20261214-10",
   "session_status": "active",
   "streams": {
     "data/learning/learning_events.jsonl": {
@@ -15,21 +15,21 @@
       "blob_sha": "5e031876cf4c646df9f9474db03390b87df8110c"
     },
     "data/learning/exposure_events.jsonl": {
-      "count": 34,
-      "last_id": "X0034",
-      "last_at": "2026-12-14T23:58:28.084Z",
-      "blob_sha": "668b413319ab5bcde311acec9ab5e4ad3af95161"
+      "count": 36,
+      "last_id": "X0036",
+      "last_at": "2026-12-15T00:23:38.173Z",
+      "blob_sha": "7dbaddbba0c35c27f2f34d845f7ae9a783a8ce33"
     },
     "data/learning/context_checkpoints.jsonl": {
-      "count": 9,
-      "last_id": "CP-20261214-09",
-      "last_at": "2026-12-14T23:58:28.084Z",
-      "blob_sha": "780dab6deadefce38b67e5505ffcdab31f7af6c7"
+      "count": 10,
+      "last_id": "CP-20261214-10",
+      "last_at": "2026-12-15T00:23:38.173Z",
+      "blob_sha": "dd03557e0c17eda6a71e63f19c0d5fa7cb10cbe8"
     }
   },
   "state_files": {
     "state/active_session.md": {
-      "blob_sha": "093e27eec04908a041506182805f714ca431a2c3"
+      "blob_sha": "0eb75562b4e149751573c3d2487007bee32893e5"
     },
     "state/current_state.md": {
       "blob_sha": "f649148091b5b053659bd733f73d17c058efb5b1"
@@ -41,5 +41,5 @@
       "blob_sha": "bd9a4afafccc3a8452510ddde3cc02d3863d858f"
     }
   },
-  "notes": "Bilingual practice notes expanded. Two rounds pending. No new scored attempts."
+  "notes": "Short review updated. Mock rounds pending. No new scored attempts."
 }
